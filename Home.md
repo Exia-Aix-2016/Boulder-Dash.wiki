@@ -1,6 +1,6 @@
 # Welcome to the Boulder-Dash wiki!
 
 ## Summary
-* [Specification](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications)
+* [Specifications](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications)
 * [JavaDoc](https://exia-aix-a1.github.io/Boulder-Dash/JavaDoc/)
 * [DataBase modelization](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/DataBase-modelization)
