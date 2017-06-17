@@ -41,7 +41,7 @@ Actions:
 * Kill entity under it
 * Create diamond when fall on monster
 
-*** 
+***
 #### Diamonds
 Constrains:
 * Gravity
