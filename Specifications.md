@@ -1,5 +1,8 @@
 # Specifications
-
+## SUMMARY
+* [Game](#Game)
+* [Components](#Components)
+***
 ## Game
 _A miner called Rockford is in a mine and searching for diamonds.
 He can dig dirt and move rocks._
