@@ -77,4 +77,16 @@ _Map full screen with ROCKFORD and HUD. The camera follows ROCKFORD._
 * Time remaining
 * Score: relation between time, diamonds and monsters killed
 ***
+![interface](https://github.com/Exia-Aix-A1/Boulder-Dash/blob/master/Documentation/Wiki/img/interface.png)
 
+### Controls
+
+|   Action   |    Key   |
+|:----------:|:--------:|
+|     Up     |   KeyUp  |
+|    Down    |  KeyDown |
+|    Left    |  KeyLeft |
+|    Right   | KeyRight |
+|   Restart  |     R    |
+| Pause/Play |   Enter  |
+|    Close   |    Esc   |
