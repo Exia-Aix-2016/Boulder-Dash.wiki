@@ -8,40 +8,40 @@ He can dig dirt and move rocks._
 #### The miner
 * name : Rockford 
 * Life: one
-***
+
 Constrains:
 * Dirt
 * Walls
-***
+
 
 Movement: 
 * Up.
 * Left.
 * Right.
 * Down.
-***
+
 Actions:
 * Dig
 * Push rocks only left and right
 * Pickup diamonds
-***
 
+***
 #### Rocks
 Constrains:
 * Gravity
 * Dirt
 * Walls
-***
+
 Movement: 
 * Left
 * Right
 * Down
-***
+
 Actions:
 * Kill entity under it
 * Create diamond when fall on monster
-*** 
 
+*** 
 #### Diamonds
 Constrains:
 * Gravity
@@ -50,24 +50,25 @@ Constrains:
 ***
 Movement: 
 * Down
+
 ***
 #### Monsters
 Life: one
-***
+
 Constrains:
 * Dirt
 * Walls
-***
+
 Movement:
 * Up
 * Left
 * Right
 * Down
-***
+
 Actions: 
 * Kill player
-***
 
+***
 ## Interfaces
 _Map full screen with ROCKFORD and HUD. The camera follows ROCKFORD._
 
@@ -75,9 +76,9 @@ _Map full screen with ROCKFORD and HUD. The camera follows ROCKFORD._
 * Number of diamonds left
 * Time remaining
 * Score: relation between time, diamonds and monsters killed
+
 ***
 ![interface](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/interface.png)
-
 ### Controls
 
 |   Action   |    Key   |
