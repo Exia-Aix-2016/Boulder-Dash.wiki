@@ -1,4 +1,4 @@
 # Welcome to the Boulder-Dash wiki!
 
 ## Summary
-* Specification
+* [Specification](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications)
