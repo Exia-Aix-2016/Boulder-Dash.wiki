@@ -1,7 +1,7 @@
 # Specifications
 ## SUMMARY
-* [Game](#Game)
-* [Components](#Components)
+* [Game](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications/_edit#Game)
+* [Components](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications/_edit#Components)
 ***
 ## Game
 _A miner called Rockford is in a mine and searching for diamonds.
