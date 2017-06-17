@@ -79,6 +79,7 @@ _Map full screen with ROCKFORD and HUD. The camera follows ROCKFORD._
 
 ***
 ![interface](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/interface.png)
+***
 ### Controls
 
 |   Action   |    Key   |
