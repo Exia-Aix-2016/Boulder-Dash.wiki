@@ -2,4 +2,4 @@
 
 ## Summary
 * [Specification](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications)
-* [JavaDoc](exia-aix-a1.github.io/Boulder-Dash/JavaDoc)
+* [JavaDoc](https://exia-aix-a1.github.io/Boulder-Dash/JavaDoc/)
