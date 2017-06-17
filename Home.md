@@ -3,3 +3,4 @@
 ## Summary
 * [Specification](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Specifications)
 * [JavaDoc](https://exia-aix-a1.github.io/Boulder-Dash/JavaDoc/)
+* [https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/DataBase-modelization](DataBase modelization)
