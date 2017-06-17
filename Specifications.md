@@ -47,7 +47,7 @@ Constrains:
 * Gravity
 * Dirt
 * Walls
-***
+
 Movement: 
 * Down
 
