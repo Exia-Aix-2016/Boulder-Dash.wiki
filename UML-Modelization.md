@@ -8,6 +8,14 @@ Here you will find the UML modeling of our project.
 ***
 # Componsants Diagram
 ![Composants Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ComposantsDiagram.png)
+
+There are many components:
+* The firts one is the DAO, to create a connexion between our program and the database and to interact with it. 
+* The worldloader create a map tahnks to the dats from the dao or to load a map from a text file and to send it to the database, with the dao's interfact IMap.
+* The menu used to to launch the differents from the game.
+* The game use IMap interfact to load and launch the map and use IFinishWorld to finish the level. 
+* The engine use IWorld to interact with the elements of the world. With that, it loads the map, play sounds and bring contexts to entities.
+* The world containt all the elements of the map, and the characteristics of this elements.
 ***
 # Package Diagram
 ![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
