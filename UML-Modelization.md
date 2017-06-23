@@ -49,9 +49,15 @@ The DAO allows to establish a connection between the game and the database.
 (in green its a test class)
 
 * The DAO Class is a *singleton* it allow to create only one connection between game and dataBase.
+
+
 * The MapDao use DAO to get the connection with dataBase. This class Allow to interact with database (execute CRUD)
 It execute a *stocked routines dataBase* to add, get, remove map, object which compose the map or Object type (Dirt, Diamond, etc...)
+
+
 * The Parameters Class is a generic class. It allows to represent the parameters that will be sent in the stored procedures. Since the parameters can be set to IN, OUT or INTOUT, it contains an Enum TypeParameters, and finally a generic object that represents the element of the parameter.
+
+
 * The ObjectType enumeration represents the  elements which compose a map.
 ***
 ## GAME
