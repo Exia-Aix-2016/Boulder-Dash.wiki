@@ -25,13 +25,21 @@ TODO
 ![Menu Diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramMenu.png)
 ***
 ## ENGINE
+![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
 ***
 ## WORLD
+![class diagram world](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
 ### behavior
+
 ### elements
-### reation
+![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
+#### Entities
+![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEntity.png)
+#### Blocks
+### reaction
 ***
 ## WORLDLOADER
+![class diagram worldLoader](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
 ***
 # Sequence Diagram
 ***
