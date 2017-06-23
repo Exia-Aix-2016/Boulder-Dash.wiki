@@ -47,7 +47,7 @@ TODO
 # Sequence Diagram
 ***
 ## LaunchSequence
-![]( Boulder-Dash/docs/Wiki/img/launchsequence.PNG )
+![]( https://github.com/Exia-Aix-A1/Boulder-Dash/docs/Wiki/img/launchsequence.PNG )
 
 ***
 
