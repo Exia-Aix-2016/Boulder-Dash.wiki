@@ -4,56 +4,51 @@ Here you will find the UML modeling of our project.
 * A package diagram
 * Class diagrams
 * Sequence diagrams
-
+* Composants diagrams
 ***
-
 # Package Diagram
 TODO
-
-* The DAO package : is used to connect and interact with database (CRUD) it It encapsulates the data access.
-* The Game package :
-* The Menu package : 
-* The World package : 
-* The WorldLoader package : 
+* The DAO package is used to connect and interact with database (CRUD), it encapsulates the data access.
+* The Game package is the main's package, used to initialize the program
+* The Menu package contain the menu of the game and the interface to launch a level
+* The World package contain all the elements of the game and their behaviors 
+* The WorldLoader package is used to load a map from the informations extracted thanks to the DAO
 ***
-
 # Class Diagrams
 ## DAO (Data Access Object)
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramDAO.png)
 ***
 ## GAME
-
-
 ***
 ## MENU
-
-
 ***
-
 ## ENGINE
 ***
-
 ## WORLD
 ### behavior
-
 ### elements
-
 ### reation
-
 ***
 ## WORLDLOADER
-
 ***
 # Sequence Diagram
 ***
 ## LaunchSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/launchsequence.PNG )
-
 ***
-
 ## TickSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
-
 ***
-
 # Componsants Diagram
+***
+## DAO
+***
+## Engine
+***
+## Game
+***
+## Menu
+***
+## World
+***
+## WorldLoader
+***
