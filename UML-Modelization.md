@@ -208,6 +208,21 @@ etc ...
 ***
 ## LaunchSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/launchsequence.PNG )
+
+* This sequence diagram allows to explain temporarily the sequence of launch of the game.
+
+1. We have the GameBoot which instantiates the engine and the menu.
+
+
+2. The menu recovers the list of available worlds given by the DAO.
+
+
+3. The menu (via user action) asks the GameBoot to start the game.
+
+
+4. The GameBoot asks the DAO to provide the map requested by the user, once received, it sends the RawMap to the worldloader which will transform this RawMap into World usable by the engine.
+
+5. The gameBoot send to the engine the map and the game starts!
 ***
 ## TickSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
