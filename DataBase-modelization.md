@@ -29,8 +29,20 @@ If a ObjectType change in TypeObject table, it will change in ObjectMap table.
 We got nine stored routines : 
 
 * ```sql addMap(IN nameMap VARCHAR(255), IN width INT, IN heigh INT, IN nbrDiamond INT, IN timeremaining INT)```
+Allow to add a Map in dataBase
+parameter : 
+ - nameMap : name of the map (VARCHAR)
+ - width map (INT)
+ - Height map (INT)
+ - nbrDiamond : number of diamond which compose the map (INT)
+ - timeremaining : Time remaining to complete the game (INT)
 
 * ```sql addMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255), IN X INT, IN Y INT)```
+parameter : 
+ - nameMAP : The name of the map where the object will be added (VARCHAR)
+ - nameElement : The name of the element to add (VARCHAR)
+ - X : the coordinate x on the map (INT)
+ - Y : the coordinate y on the map (INT)
 
 * ```sql addObjectType(IN OType VARCHAR(255))```
 
