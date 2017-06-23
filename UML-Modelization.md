@@ -7,7 +7,7 @@ Here you will find the UML modeling of our project.
 * Composants diagrams
 ***
 # Package Diagram
-![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/Package Diagram.png)
+![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
 
 ***
 # Class Diagrams
