@@ -26,3 +26,22 @@ If a ObjectType change in TypeObject table, it will change in ObjectMap table.
 ***
 
 ## Stored routines
+We got nine stored routines : 
+
+* ```sql addMap(IN nameMap VARCHAR(255), IN width INT, IN heigh INT, IN nbrDiamond INT, IN timeremaining INT)```
+
+* ```sql addMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255), IN X INT, IN Y INT)```
+
+* ```sql addObjectType(IN OType VARCHAR(255))```
+
+* ```sql getMap(IN NameMap VARCHAR(255))```
+
+* ```sql getMapNames()```
+
+* ```sql getMapObjects(IN NameMap VARCHAR(255))```
+
+* ```sql removeMap(IN nameMap VARCHAR(255))```
+
+* ```sql removeMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255))```
+
+* ```sql removeObjectType(IN OType VARCHAR(255))```
