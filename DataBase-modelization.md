@@ -37,23 +37,23 @@ parameter :
  - nbrDiamond : number of diamond which compose the map (INT)
  - timeremaining : Time remaining to complete the game (INT)
 
-* ```sql addMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255), IN X INT, IN Y INT)```
+###### ```sql addMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255), IN X INT, IN Y INT)```
 parameter : 
- -- nameMAP : The name of the map where the object will be added (VARCHAR)
+ -nameMAP : The name of the map where the object will be added (VARCHAR)
  - nameElement : The name of the element to add (VARCHAR)
  - X : the coordinate x on the map (INT)
  - Y : the coordinate y on the map (INT)
 
-* ```sql addObjectType(IN OType VARCHAR(255))```
+###### ```sql addObjectType(IN OType VARCHAR(255))```
 
-* ```sql getMap(IN NameMap VARCHAR(255))```
+###### ```sql getMap(IN NameMap VARCHAR(255))```
 
-* ```sql getMapNames()```
+###### ```sql getMapNames()```
 
-* ```sql getMapObjects(IN NameMap VARCHAR(255))```
+###### ```sql getMapObjects(IN NameMap VARCHAR(255))```
 
-* ```sql removeMap(IN nameMap VARCHAR(255))```
+###### ```sql removeMap(IN nameMap VARCHAR(255))```
 
-* ```sql removeMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255))```
+###### ```sql removeMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255))```
 
-* ```sql removeObjectType(IN OType VARCHAR(255))```
+###### ```sql removeObjectType(IN OType VARCHAR(255))```
