@@ -20,6 +20,9 @@ There are many components:
 # Package Diagram
 ![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
 </br>
+</br>
+</br>
+</br>
 Here you can see the differently packages which compose our game.
 * The DAO package contains the classes that allow communication of the game to the database.
 </br>
