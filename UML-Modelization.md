@@ -43,6 +43,10 @@ Here you can see the differently packages which compose our game.
 # Class Diagrams
 ## DAO (Data Access Object)
 ![DAO Class diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramDAO.png)
+
+The DAO allows to establish a connection between the game and the database.
+
+(in green its a test class)
 ***
 ## GAME
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
