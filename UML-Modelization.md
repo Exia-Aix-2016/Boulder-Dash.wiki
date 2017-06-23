@@ -7,12 +7,8 @@ Here you will find the UML modeling of our project.
 * Composants diagrams
 ***
 # Package Diagram
-## DAO
-## Engine
-## Game
-## Menu
-## World
-## WorldLoader
+![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/Package Diagram.png)
+
 ***
 # Class Diagrams
 ## DAO (Data Access Object)
