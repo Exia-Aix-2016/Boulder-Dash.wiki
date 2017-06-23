@@ -47,6 +47,7 @@ TODO
 # Sequence Diagram
 ***
 ## LaunchSequence
+![]( Boulder-Dash/docs/Wiki/img/launchsequence.PNG )
 
 ***
 
