@@ -1,7 +1,6 @@
 # UML Modelization
 Here you will find the UML modeling of our project.
 ##### **You will find :**
-* A package diagram
 * Class diagrams
 * Sequence diagrams
 * Composants diagrams
