@@ -229,5 +229,13 @@ etc ...
 ***
 ## TickSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
+
+* This sequence diagram allows to explain temporarily the sequence of the creation of the "tick", the metronome of the game.
+
+1. Generate a new tick for an entity A
+
+2. This entity will get his context thanks to the the engine, then his context (from the Context), his reaction from his enteraction with the other entitry, entity B and finaly check his the previous reaction exist, this will perform this reaction
+
+3. The engine instanciate a new context for the entity  
 ***
 
