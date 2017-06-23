@@ -1,7 +1,7 @@
 # DATABASE MODELIZATION
 
-## MLD
-![MLD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MLD.png)
+## MLD (logical model of the database)
+![LMD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MLD.png)
 ***
 #### Explanations
 
@@ -21,3 +21,5 @@ ObjectMap_Map_MapName_fk FOREIGN KEY (MapName) REFERENCES Map (MapName) ON DELET
 ObjectMap_ObjectType_TypeObject_fk FOREIGN KEY (TypeObject) REFERENCES ObjectType (TypeObject) ON UPDATE CASCADE
 ```
 ***
+
+## Stored routines
