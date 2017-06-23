@@ -37,16 +37,13 @@ We got nine stored routines :
 
 ###### ```sql addObjectType(IN OType VARCHAR(255))```
 * Allow to add the Object map.
-parameter : 
- - Otype : The type of object you add (VARCHAR)
 
 ###### ```sql getMap(IN NameMap VARCHAR(255))```
 * Allow to get an map.
-parameter  :
- - NameMap : Name of the map to get (VARCHAR)
 
 ###### ```sql getMapNames()```
 * Allow to get the list of map names.
+
 ###### ```sql getMapObjects(IN NameMap VARCHAR(255))```
 * Allow to retrieve objects  map.
 
@@ -55,5 +52,6 @@ parameter  :
 
 ###### ```sql removeMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255))```
 * Allow to remove Map Object.
+
 ###### ```sql removeObjectType(IN OType VARCHAR(255))```
 * Allow to remove Object type.
