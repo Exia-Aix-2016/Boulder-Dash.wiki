@@ -5,9 +5,9 @@
 
 * [UML Modelization](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/UML-Modelization)
 
-* [Source code](https://github.com/Exia-Aix-A1/Boulder-Dash)
-
 * [DataBase modelization](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/DataBase-modelization)
+
+* [Source code](https://github.com/Exia-Aix-A1/Boulder-Dash)
 
 * [JavaDoc](https://exia-aix-a1.github.io/Boulder-Dash/JavaDoc/)
 
