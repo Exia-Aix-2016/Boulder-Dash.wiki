@@ -55,3 +55,5 @@ TODO
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
 
 ***
+
+# Componsants Diagram
