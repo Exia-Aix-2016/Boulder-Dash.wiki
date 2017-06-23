@@ -19,7 +19,13 @@ There are many components:
 ***
 # Package Diagram
 ![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
-
+Here you can see the differently packages which compose our game.
+* The DAO package contains the classes that allow communication of the game to the database
+* The menu package shows the different menu and submenu it allow to launch a level, or load a map into the database, This package needs the DAO package to display the different map to load or to load a map into the database.
+* The game package will create the menu and launch the game via the engine package.
+* The engine package manage all elements of game, it load map elements, generate ticks, display HUD, play sound, give a context to entity.
+* The world package represente the map and the elements that compose it and the entity, Each element contains its view. Moreover, the entities have behavior and reactions.
+* The worldLoader package is a Factory allow Change the map given by the DAO in World usable by the engine.
 ***
 # Class Diagrams
 ## DAO (Data Access Object)
