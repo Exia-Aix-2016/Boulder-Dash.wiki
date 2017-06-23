@@ -7,12 +7,12 @@ Here you will find the UML modeling of our project.
 * Composants diagrams
 ***
 # Package Diagram
-TODO
-* The DAO package is used to connect and interact with database (CRUD), it encapsulates the data access.
-* The Game package is the main's package, used to initialize the program
-* The Menu package contain the menu of the game and the interface to launch a level
-* The World package contain all the elements of the game and their behaviors 
-* The WorldLoader package is used to load a map from the informations extracted thanks to the DAO
+## DAO
+## Engine
+## Game
+## Menu
+## World
+## WorldLoader
 ***
 # Class Diagrams
 ## DAO (Data Access Object)
