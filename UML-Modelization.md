@@ -173,6 +173,26 @@ The player will have to join the exit
 
 ### reaction
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramReaction.png)
+
+* The reaction is a result of an interaction between Element (each element can have many reactions)
+
+The kill reaction,  will be executed when a player hit a monster for example.
+
+
+Push will be executed when the player push a stone.
+
+
+Heap when the player retrieves a diamond.
+
+
+Remove when mine player dig the dirt.
+
+
+etc ...
+
+* The Enumeration Side allow to know which side of the element interacts with another, will trigger an action (You can define all sides).
+
+
 ***
 ## WORLDLOADER
 ![class diagram worldLoader](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
