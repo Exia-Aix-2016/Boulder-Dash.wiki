@@ -39,7 +39,7 @@ parameter :
 
 ###### ```sql addMapElement(IN nameMAP VARCHAR(255), IN nameElement VARCHAR(255), IN X INT, IN Y INT)```
 parameter : 
- -nameMAP : The name of the map where the object will be added (VARCHAR)
+ - nameMAP : The name of the map where the object will be added (VARCHAR)
  - nameElement : The name of the element to add (VARCHAR)
  - X : the coordinate x on the map (INT)
  - Y : the coordinate y on the map (INT)
