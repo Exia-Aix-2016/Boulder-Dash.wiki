@@ -19,7 +19,6 @@ TODO
 
 # Class Diagrams
 ## DAO (Data Access Object)
-![DAO Class Diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassDiagrammeDAO.png)
 
 ***
 ## GAME
@@ -35,6 +34,11 @@ TODO
 ***
 
 ## WORLD
+### behavior
+
+### elements
+
+### reation
 
 ***
 ## WORLDLOADER
