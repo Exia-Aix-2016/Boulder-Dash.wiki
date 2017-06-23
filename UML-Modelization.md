@@ -131,39 +131,38 @@ A context is the element in front of the entity that requests it.
 
 * Each entity has behaviors defined by these classes (Each entity can be has many behavior. we can add Gravity with MonsterMove if we want)
 
-* ArrowKeyControl is a behaviors character because the caracter is controllable by the user.
+* ArrowKeyControl is a behaviors character because the character is controllable by the user.
 
-* Gravity is a behavior given to entities that may have fallen (diamond and rock).
+* Gravity is a behavior given to entities that may have fallen (diamonds and rocks).
 
 * MonsterMove is simply the movement to and from the monster. 
 
 ### elements
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
 
-* The Element class is at the very top of the inheritance hierarchy of blocks and entities
-This is also a JComponent (we used swing to handle collisions between element via interact ()).
+* The Element class is at the very top of the inheritance hierarchy of blocks and entities.
+This is also a JComponent (we used swing to handle collisions between element via interact() ).
 
-* Each Element has a sprite manager to manage its sprite (Allows to change sprite in the direction of the element).
+* Each Element has a sprite manager to manage its sprite (allows to change sprite in the direction of the element).
 
-
-* Interface IAction represente the possible action by a Element or Reactions associated with it.
+* Interface IAction represente the possible action by an Element or Reactions associated with it.
 
 
 #### Entities
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEntity.png)
 
-* The entities is a Runnable (Thread). hey implement IMovement which represents their basic movement and basic management.
+* The entities is a Runnable (Thread). They implement IMovement which represents their basic movement and basic management.
 
 * Each entity has a state manager that manages their state (the state manager contains a stack of states that the entity has had).
 
-* A State represente the state of the entity (WAITING, MOVE UP, MOVE DOWN, MOVE UP, etc... ) The state is an indication, for example if the entity is facing a wall but which wishes to advance, the state will be MOVING-BLOCKED. And the entity will not advance but will remain in this state of wishes to advance.
+* A State represente the state of the entity (WAITING, MOVE UP, MOVE DOWN, MOVE UP, etc... ). The state is an indication, for example if the entity is facing a wall but which wishes to advance, the state will be MOVING-BLOCKED, and the entity will not advance but will remain in this state of wishes to advance.
 
 * The state allows us to have a good information on the evolution of the entities and thus to be able to manage behaviors more easily.
 
 #### Blocks
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBlock.png)
 
-* The blocks are the no moveable elements. It's a Dirt, Wall and Exit.
+* The blocks are the no moveable elements. For exemple,  a Dirt, a Wall or an Exit.
 
 The dirt will be mined by the player.
 
@@ -188,7 +187,7 @@ Push will be executed when the player push a stone.
 Heap when the player retrieves a diamond.
 
 
-Remove when mine player dig the dirt.
+Remove when the player dig the dirt.
 
 
 etc ...
@@ -202,7 +201,7 @@ etc ...
 
 (in green is a Class Test)
 
-* WorldLoader allow to load a map from dataBase by the DAO or load the map from a File .txt
+* WorldLoader allows to load a map from dataBase by the DAO or load the map from a text file
 
 * FactoryElement allows the worldloader to create the elements which compose the map. But also to group in the same place the creation of the elements.
 
