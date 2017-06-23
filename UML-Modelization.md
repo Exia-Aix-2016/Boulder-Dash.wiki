@@ -66,10 +66,23 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 ## GAME
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
 
-
+* Game boot allow to display a menu, instanciate engine, Dao, With interface IFinishWorld engine can sent to gameBoot if the game is finish. And Ilauch is a interface for the menu to launch the game.
 ***
 ## MENU
 ![Menu Diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramMenu.png)
+
+
+* The menu displays different button to start a game, load a world in the database each button can display submenu (example the button <load map> displays the directory menu to load map in database)
+
+
+* IMenuAction is a Interface which corresponds a each possible actions when player press a button.
+
+
+* WorldPanel is a submenu for displays the button to load the map.
+
+* FinalScreen represente the menu when player win or lose.
+
+* 
 ***
 ## ENGINE
 ![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
