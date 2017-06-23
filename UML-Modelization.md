@@ -54,12 +54,14 @@ The DAO allows to establish a connection between the game and the database.
 * The MapDao use DAO to get the connection with dataBase. This class Allow to interact with database (execute CRUD)
 It execute a *stocked routines dataBase* to add, get, remove map, object which compose the map or Object type (Dirt, Diamond, etc...)
 
-*IMap is an interface that makes it possible to make the bridge between the DAO and the rest of the program
 
 * The Parameters Class is a generic class. It allows to represent the parameters that will be sent in the stored procedures. Since the parameters can be set to IN, OUT or INTOUT, it contains an Enum TypeParameters, and finally a generic object that represents the element of the parameter.
 
 
 * The ObjectType enumeration represents the  elements which compose a map.
+
+
+* IMap is an interface that makes it possible to make the bridge between the DAO and the rest of the program.
 ***
 ## GAME
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
