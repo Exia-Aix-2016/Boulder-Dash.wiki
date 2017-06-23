@@ -22,6 +22,7 @@ TODO
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
 ***
 ## MENU
+![Menu Diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramMenu.png)
 ***
 ## ENGINE
 ***
