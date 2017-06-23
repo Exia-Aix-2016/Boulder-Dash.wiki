@@ -6,7 +6,8 @@
 #### Explanations
 
 We got three tables.
-* The first one, the Map table, contain the name of the map (primary key) and its dimensions (width, height)
+* The first one, the Map table, contain the name of the map (primary key), its dimensions (width, height) and the number of diamond and the time to finish the level.
+
 * The second, the ObjectType table, contain the differents types of elements (primary key) that will compose the Map (Dirt, Rock, Monsters, character, Diamond, Wall).
 
 Finally, these two tables are linked by the ObjectMap relation which contain the primary key of the Map table and the ObjectType table, and this key will additionally be composed of the x and y coordinates (avoids redundancy of entry in the Table).
@@ -16,10 +17,13 @@ Finally, these two tables are linked by the ObjectMap relation which contain the
 ```sql 
 ObjectMap_Map_MapName_fk FOREIGN KEY (MapName) REFERENCES Map (MapName) ON DELETE CASCADE ON UPDATE CASCADE
 ```
+So if a map is deleted from the Map table, the elements that compose it are removed from the ObjectMap.
+
 * The update of an Object Type entry is propagated in ObjectMap the deletion will be blocked : 
 ```sql 
 ObjectMap_ObjectType_TypeObject_fk FOREIGN KEY (TypeObject) REFERENCES ObjectType (TypeObject) ON UPDATE CASCADE
 ```
+If a ObjectType change in TypeObject table, it will change in ObjectMap table.
 ***
 
 ## Stored routines
