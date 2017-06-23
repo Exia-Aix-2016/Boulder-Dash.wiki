@@ -80,12 +80,24 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 
 * WorldPanel is a submenu for displays the button to load the map.
 
+
 * FinalScreen represente the menu when player win or lose.
 
 
 ***
 ## ENGINE
 ![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
+(zoom your navigator to see better diagram)
+
+* The engine is the central element of the game, it rhythms the entities using the tickGenerator, allows to play sounds, it also gives the entities their contexts of evolutions in the world.
+
+* IEngine is a interface between Engine and World, allow to entities access engine method (get their context for example)
+
+* Each element of our game Is rhythmic by ticks at each ticks the entities will be able to perform an action. So each entity is a ***TickListener***. The ***TickGenerator*** class generates the ticks.
+
+* We do not use an array to stores the elements of the map. So our entities dont know what is around them. So they need to know the context in they evolve. So the Context class returns them this context.
+A context is the element in front of the entity that requests it.
+
 ***
 ## WORLD
 ![class diagram world](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
