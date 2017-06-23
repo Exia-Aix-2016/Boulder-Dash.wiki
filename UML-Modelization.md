@@ -82,7 +82,7 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 
 * FinalScreen represente the menu when player win or lose.
 
-* 
+
 ***
 ## ENGINE
 ![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
