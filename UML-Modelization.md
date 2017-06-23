@@ -1,10 +1,10 @@
 # UML Modelization
 Here you will find the UML modeling of our project.
 ##### **You will find :**
+* Composants diagrams
 * Package diagrams
 * Class diagrams
 * Sequence diagrams
-* Composants diagrams
 ***
 # Package Diagram
 ![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
