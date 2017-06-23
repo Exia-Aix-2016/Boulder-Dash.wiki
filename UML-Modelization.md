@@ -62,6 +62,9 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 
 
 * IMap is an interface that makes it possible to make the bridge between the DAO and the rest of the program.
+
+* RawMap and RawElement represente the Database Map and DataBase element. They are not yet objects usable by the game engine. They will be objects usable by the engine when they will be transformed by the worldloader into World and Elements (Block & Entity).
+
 ***
 ## GAME
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
