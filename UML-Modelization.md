@@ -47,10 +47,11 @@ TODO
 # Sequence Diagram
 ***
 ## LaunchSequence
-![]( https://github.com/Exia-Aix-A1/Boulder-Dash/docs/Wiki/img/launchsequence.PNG )
+![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/launchsequence.PNG )
 
 ***
 
 ## TickSequence
+![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
 
 ***
