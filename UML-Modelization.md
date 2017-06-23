@@ -6,6 +6,9 @@ Here you will find the UML modeling of our project.
 * Class diagrams
 * Sequence diagrams
 ***
+# Componsants Diagram
+
+***
 # Package Diagram
 ![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
 
@@ -47,4 +50,4 @@ Here you will find the UML modeling of our project.
 ## TickSequence
 ![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
 ***
-# Componsants Diagram
+
