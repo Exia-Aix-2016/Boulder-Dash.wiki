@@ -1,15 +1,11 @@
 # DATABASE MODELIZATION
 
-## MCD
-![MLD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MCD.png)
-
-***
 ## MLD
 ![MLD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MLD.png)
 ***
 #### explanations
 
-We have two tables.
+We have three tables.
 * The first one, the Map table, will contain the name of the map (primary key) and its dimensions (width, height)
 * The second, the ObjectType table, will contain the different types of elements (primary key) that will compose the Map (Dirt, Rock, Monsters, character, Diamond, Wall).
 
