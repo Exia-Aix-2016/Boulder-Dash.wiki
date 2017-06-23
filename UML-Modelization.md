@@ -196,6 +196,13 @@ etc ...
 ***
 ## WORLDLOADER
 ![class diagram worldLoader](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
+
+(in green is a Class Test)
+
+* WorldLoader allow to load a map from dataBase by the DAO or load the map from a File .txt
+
+* FactoryElement allows the worldloader to create the elements which compose the map. But also to group in the same place the creation of the elements.
+
 ***
 # Sequence Diagram
 ***
