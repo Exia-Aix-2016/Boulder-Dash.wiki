@@ -15,4 +15,6 @@
 
 * [Git activities repport](https://github.com/Exia-Aix-A1/Boulder-Dash/graphs/contributors)
 
+* [Map Maker Tutorial](https://github.com/Exia-Aix-A1/Boulder-Dash/wiki/Map-Maker-Tutorial)
+
 ***
