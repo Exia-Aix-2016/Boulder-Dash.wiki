@@ -22,10 +22,6 @@ TODO
 ![DAO Class Diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassDiagrammeDAO.png)
 
 ***
-## DAO
-
-***
-
 ## GAME
 
 ***
