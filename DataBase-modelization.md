@@ -5,11 +5,11 @@
 ***
 #### explanations
 
-We have three tables.
-* The first one, the Map table, will contain the name of the map (primary key) and its dimensions (width, height)
-* The second, the ObjectType table, will contain the different types of elements (primary key) that will compose the Map (Dirt, Rock, Monsters, character, Diamond, Wall).
+We got three tables.
+* The first one, the Map table, contain the name of the map (primary key) and its dimensions (width, height)
+* The second, the ObjectType table, contain the differents types of elements (primary key) that will compose the Map (Dirt, Rock, Monsters, character, Diamond, Wall).
 
-Finally, these two tables are linked by the ObjectMap relation that will contain the primary key of the Map table, that of the ObjectType table, and this key will additionally be composed of the x and y coordinates (avoids redundancy of entry in the Table).
+Finally, these two tables are linked by the ObjectMap relation which contain the primary key of the Map table and the ObjectType table, and this key will additionally be composed of the x and y coordinates (avoids redundancy of entry in the Table).
 ***
 ## CUSTOMIZATION DATABASE
 * Updating or deleting an entry in Map is propagated in ObjectMap : 
