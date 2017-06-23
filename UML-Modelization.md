@@ -162,7 +162,7 @@ This is also a JComponent (we used swing to handle collisions between element vi
 
 * The blocks are the no moveable elements. It's a Dirt, Wall and Exit.
 
-The land will be mined by the player.
+The dirt will be mined by the player.
 
 
 The player will not be able to cross the walls
