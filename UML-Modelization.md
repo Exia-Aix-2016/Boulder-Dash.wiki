@@ -87,6 +87,8 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 ***
 ## ENGINE
 ![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
+
+
 (zoom your navigator to see better diagram)
 
 * The engine is the central element of the game, it rhythms the entities using the tickGenerator, allows to play sounds, it also gives the entities their contexts of evolutions in the world.
@@ -101,8 +103,37 @@ A context is the element in front of the entity that requests it.
 ***
 ## WORLD
 ![class diagram world](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
+
+(zoom your navigator to see better diagram)
+
+* IWorld is an interface between World and engine. it allows to perfom action on element in world.
+
+
+* ICreateWorld is an interface allows to add entity or blocks.
+
+
+* World contain Elements block or entities in ArrayList each Element has a coordonate (Position Class).
+
+
+* IControllable is an interface used by Entities to move in the world.
+
+
+* IComponent is an interface which represente the Entities and the Blocks in the map.
+
+
+* IEntity is an interface used by Entities to load their behavior.
+
 ### behavior
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBehavior.png)
+
+* Each entity has behaviors defined by these classes (Each entity can be has many behavior. we can add Gravity with MonsterMove if we want)
+
+* ArrowKeyControl is a behaviors character because the caracter is controllable by the user.
+
+* Gravity is a behavior given to entities that may have fallen (diamond and rock).
+
+* MonsterMove is simply the movement to and from the monster. 
+
 ### elements
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
 #### Entities
