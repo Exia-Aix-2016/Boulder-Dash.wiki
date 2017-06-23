@@ -20,8 +20,6 @@ TODO
 # Class Diagrams
 ## DAO (Data Access Object)
 ![DAO Class Diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassDiagrammeDAO.png)
-![DiagramClass DAO](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassDiagramDAO2.png)
-
 
 ***
 ## DAO
