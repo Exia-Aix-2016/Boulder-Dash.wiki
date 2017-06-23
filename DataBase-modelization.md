@@ -3,7 +3,7 @@
 ## MLD
 ![MLD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MLD.png)
 ***
-#### explanations
+#### Explanations
 
 We got three tables.
 * The first one, the Map table, contain the name of the map (primary key) and its dimensions (width, height)
