@@ -30,13 +30,15 @@ TODO
 ## WORLD
 ![class diagram world](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
 ### behavior
-
+![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBehavior.png)
 ### elements
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
 #### Entities
 ![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEntity.png)
 #### Blocks
+![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBlock.png)
 ### reaction
+![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramReaction.png)
 ***
 ## WORLDLOADER
 ![class diagram worldLoader](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
