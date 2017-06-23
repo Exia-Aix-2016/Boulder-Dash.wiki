@@ -46,7 +46,7 @@ Here you can see the differently packages which compose our game.
 
 The DAO allows to establish a connection between the game and the database.
 
-(in green its a test class)
+(in <span style="color:green">green</span> its a test class)
 ***
 ## GAME
 ![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
