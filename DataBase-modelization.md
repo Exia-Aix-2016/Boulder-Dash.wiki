@@ -2,7 +2,6 @@
 
 ## MLD (logical model of the database)
 ![LMD](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/MLD.png)
-***
 #### Explanations
 
 We got three tables.
