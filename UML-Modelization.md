@@ -8,7 +8,7 @@ Here you will find the UML modeling of our project.
 ***
 
 # Package Diagram
-![Package Diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/diagramPackage.png)
+TODO
 
 * The DAO package is used to connect and interact with database (CRUD) it It encapsulates the data access.
 * The Model is the set of elements that make up the game, but also the different types of data formats useful to the program.
@@ -28,15 +28,24 @@ It will make the link between the DAO and the model.
 
 
 ***
-## Model
+## DAO
+
 ***
 
-## View
+## GAME
+
+***
+## MENU
+
+
 ***
 
-## Controller
+## ENGINE
 ***
 
-## Main
+## WORLD
+
+***
+## WORLDLOADER
 
 ***
