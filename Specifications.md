@@ -78,7 +78,7 @@ _Map full screen with ROCKFORD and HUD. The camera follows ROCKFORD._
 * Score: relation between time, diamonds and monsters killed
 
 ***
-![interface](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/Interface.png)
+![interface](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/Interface.png)
 ***
 ### Controls
 
