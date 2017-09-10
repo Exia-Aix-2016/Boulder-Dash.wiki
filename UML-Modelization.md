@@ -7,7 +7,7 @@ Here you will find the UML modeling of our project.
 * Sequence diagrams
 ***
 # Composants Diagram
-![Composants Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ComposantsDiagram.png)
+![Composants Package](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ComposantsDiagram.png)
 
 There are many components:
 * The firts one is the DAO, to create a connexion between our program and the database and to interact with it. 
@@ -18,7 +18,7 @@ There are many components:
 * The world containt all the elements of the map, and the characteristics of this elements.
 ***
 # Package Diagram
-![Diagram Package](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
+![Diagram Package](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/PackageDiagram.png)
 
 
 Here you can see the differents packages which compose our game.
@@ -42,7 +42,7 @@ Here you can see the differents packages which compose our game.
 ***
 # Class Diagrams
 ## DAO (Data Access Object)
-![DAO Class diagram](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramDAO.png)
+![DAO Class diagram](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramDAO.png)
 
 The DAO allows to establish a connection between the game and the database.
 
@@ -67,7 +67,7 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 
 ***
 ## GAME
-![Game Diagram Game](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
+![Game Diagram Game](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramGame.png)
 
 * Game boot allow to display a menu, instanciate engine, Dao, With interface IFinishWorld engine can sent to gameBoot if the game is finish. And Ilauch is a interface for the menu to launch the game.
 ***
@@ -89,7 +89,7 @@ It execute a *stocked routines dataBase* to add, get, remove map, object which c
 
 ***
 ## ENGINE
-![Engine diagram class](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
+![Engine diagram class](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramEngine.png)
 
 
 (zoom your navigator to see better diagram)
@@ -105,7 +105,7 @@ A context is the element in front of the entity that requests it.
 
 ***
 ## WORLD
-![class diagram world](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
+![class diagram world](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/CLassdiagramWorld.png)
 
 (zoom your navigator to see better diagram)
 
@@ -127,7 +127,7 @@ A context is the element in front of the entity that requests it.
 * IEntity is an interface used by Entities to load their behavior.
 
 ### behavior
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBehavior.png)
+![](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramBehavior.png)
 
 * Each entity has behaviors defined by these classes (Each entity can be has many behavior. we can add Gravity with MonsterMove if we want)
 
@@ -138,7 +138,7 @@ A context is the element in front of the entity that requests it.
 * MonsterMove is simply the movement to and from the monster. 
 
 ### elements
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
+![](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramElements.png)
 
 * The Element class is at the very top of the inheritance hierarchy of blocks and entities.
 This is also a JComponent (we used swing to handle collisions between element via interact() ).
@@ -149,7 +149,7 @@ This is also a JComponent (we used swing to handle collisions between element vi
 
 
 #### Entities
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramEntity.png)
+![](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramEntity.png)
 
 * The entities is a Runnable (Thread). They implement IMovement which represents their basic movement and basic management.
 
@@ -160,7 +160,7 @@ This is also a JComponent (we used swing to handle collisions between element vi
 * The state allows us to have a good information on the evolution of the entities and thus to be able to manage behaviors more easily.
 
 #### Blocks
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramBlock.png)
+![](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramBlock.png)
 
 * The blocks are the no moveable elements. For exemple,  a Dirt, a Wall or an Exit.
 
@@ -174,7 +174,7 @@ The player will have to join the exit
 
 
 ### reaction
-![](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramReaction.png)
+![](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramReaction.png)
 
 * The reaction is a result of an interaction between Element (each element can have many reactions)
 
@@ -197,7 +197,7 @@ etc ...
 
 ***
 ## WORLDLOADER
-![class diagram worldLoader](https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
+![class diagram worldLoader](https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ClassdiagramWorldLoader.png)
 
 (in green is a Class Test)
 
@@ -209,7 +209,7 @@ etc ...
 # Sequence Diagram
 ***
 ## LaunchSequence
-![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/launchsequence.PNG )
+![]( https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/launchsequence.PNG )
 
 * This sequence diagram allows to explain temporarily the sequence of launch of the game.
 
@@ -227,7 +227,7 @@ etc ...
 5. The gameBoot send to the engine the map and the game starts!
 ***
 ## TickSequence
-![]( https://exia-aix-a1.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
+![]( https://exia-aix-a2.github.io/Boulder-Dash/Wiki/img/ticksequence.PNG )
 
 * This sequence diagram allows to explain temporarily the sequence of the creation of the "tick", the metronome of the game.
 
